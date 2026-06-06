@@ -17,6 +17,10 @@ Discord Medic Bot — Setup Guide
 
 ถ้า bot ขึ้น "✅ บอทออนไลน์: ..." ใน console = พร้อมใช้
 
+💡  Tip: ใช้ Windows Terminal แทน cmd.exe (rendering เร็วกว่ามาก) — หรือถ้าใช้
+        cmd ต้องปิด QuickEdit Mode (คลิกขวา title bar → Properties) ไม่งั้น
+        เผลอคลิกใน window ก็จะ pause bot
+
 
 
 ====================================================
@@ -166,6 +170,11 @@ README.txt                 ไฟล์นี้
 "PrivilegedIntentsRequired"
   → กลับไปที่ Discord Developer Portal > Bot
   → เปิด MESSAGE CONTENT + SERVER MEMBERS intents
+
+"Shard ID None heartbeat blocked for more than 10 seconds"
+  → Console (cmd.exe) เขียน log ช้า → block bot
+  → ใช้ Windows Terminal แทน หรือปิด QuickEdit Mode ของ cmd
+  → bot นี้มี async logger แล้ว อาการนี้น่าจะหายไปแล้ว
 
 "ไม่มีสิทธิ์ edit dashboard"
   → message เก่าเป็นของบอทอื่น
