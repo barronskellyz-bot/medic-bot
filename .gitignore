@@ -1,12 +1,7 @@
-# Build artifacts (PyInstaller output)
-medic_bot.exe
-_internal/
-
 # Real secrets — keep .example versions in repo
 .env
-credentials.json
 
-# Runtime state files (created by bot)
+# Runtime state files (created by bot at runtime)
 data.json
 panel_state.json
 identity_map.json
