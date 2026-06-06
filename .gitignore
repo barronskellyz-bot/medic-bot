@@ -1,5 +1,6 @@
 # Real secrets — keep .example versions in repo
 .env
+credentials.json
 
 # Runtime state files (created by bot at runtime)
 data.json
